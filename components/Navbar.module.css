@@ -1,0 +1,41 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 30px;
+  margin-bottom: 100px;
+}
+
+.btn1 {
+  width: 161px;
+  height: 52px;
+  color: white;
+  background-color: #0082f4;
+  border-radius: 6px;
+  border: none;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+@media (max-width: 768px) {
+  .navbar {
+    gap: 25px;
+    margin-bottom: 50px;
+    text-align: center;
+  }
+
+  .menu {
+    display: none;
+  }
+
+  .btn1 {
+    width: 100%;
+    max-width: 100px;
+  }
+}
